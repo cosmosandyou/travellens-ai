@@ -1,0 +1,856 @@
+[
+  {
+    "id": "DUB-001",
+    "city": "Dublin",
+    "country": "Ireland",
+    "name": "Howth Cliff Path Loop",
+    "area": "Howth",
+    "description": "A three-hour coastal walk for a day with room to wander. Put nature, sea views and photography at the centre of your Dublin plan.",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Howth%20Cliff%20Path%20Dublin%20Ireland%20Travel%20Photography%20%28206945677%29.jpeg",
+    "imageCredit": "Giuseppe Milo",
+    "imageNote": "Authentic Wikimedia Commons photograph; cropped responsively to a 16:9 frame.",
+    "interests": [
+      "nature",
+      "photography",
+      "free"
+    ],
+    "environment": "outdoor",
+    "admission": 0,
+    "priceType": "free",
+    "priceNote": "Free. Pre-researched dataset; confirm current admission and any extras.",
+    "durationMinutes": 180,
+    "durationStatus": "estimated",
+    "accessible": null,
+    "reviewSentiment": null,
+    "status": "open",
+    "hiddenCandidate": false,
+    "bookingRequired": false,
+    "crowdingCaution": null,
+    "cautions": [
+      "Check weather and trail conditions."
+    ],
+    "expectation": null,
+    "reality": null,
+    "alternativeId": "DUB-002",
+    "hours": null,
+    "coordinates": null,
+    "sources": [
+      {
+        "label": "Supplied source reference",
+        "url": "https://www.visitdublin.com/howth-cliff-path-loop"
+      }
+    ],
+    "verifiedAt": null,
+    "provenance": "pre-researched",
+    "datasetDate": "2026-12-01",
+    "proposedCategory": "Recommended",
+    "variableCosts": false,
+    "reviewNote": null,
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Howth_Cliff_Path_Dublin_Ireland_Travel_Photography_(206945677).jpeg",
+    "imageLicense": "CC BY 3.0",
+    "imageAlt": "Sunset view on the Howth Cliff Path Loop in Dublin, with a person in a yellow jacket standing among flowering coastal grasses above dark sea cliffs and the Irish Sea."
+  },
+  {
+    "id": "DUB-002",
+    "city": "Dublin",
+    "country": "Ireland",
+    "name": "National Gallery of Ireland",
+    "area": "City Centre",
+    "description": "Make room for a slower kind of discovery. Explore the permanent art collection and elegant gallery spaces, with free entry and shelter from the rain.",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/National_Gallery_of_Ireland_Millennium_wing_outside.jpg",
+    "imageCredit": "DubhEire / Wikimedia Commons",
+    "imageNote": "Authentic Wikimedia Commons photograph; cropped responsively to a 16:9 frame.",
+    "interests": [
+      "art",
+      "history",
+      "free"
+    ],
+    "environment": "indoor",
+    "admission": 0,
+    "priceType": "free",
+    "priceNote": "Free. Pre-researched dataset; confirm current admission and any extras.",
+    "durationMinutes": 90,
+    "durationStatus": "estimated",
+    "accessible": true,
+    "reviewSentiment": null,
+    "status": "open",
+    "hiddenCandidate": false,
+    "bookingRequired": false,
+    "crowdingCaution": null,
+    "cautions": [
+      "Special exhibitions may cost extra.",
+      "Some temporary exhibitions are ticketed; the plan includes only the free permanent collection.",
+      "Individual rooms may close. Upper galleries begin closing at 16:50, or 19:50 on Thursdays.",
+      "Groups need to book. Oversized luggage is not accepted."
+    ],
+    "expectation": "An art museum visit always needs a paid ticket.",
+    "reality": "The permanent collection is free and needs no individual booking; some temporary exhibitions are ticketed.",
+    "alternativeId": "DUB-004",
+    "hours": {
+      "weekly": {
+        "0": [
+          660,
+          1010
+        ],
+        "1": [
+          660,
+          1010
+        ],
+        "2": [
+          555,
+          1010
+        ],
+        "3": [
+          555,
+          1010
+        ],
+        "4": [
+          555,
+          1190
+        ],
+        "5": [
+          555,
+          1010
+        ],
+        "6": [
+          555,
+          1010
+        ]
+      },
+      "closedDates": [
+        "12-24",
+        "12-25",
+        "12-26"
+      ],
+      "note": "Conservative full-collection visit end: 16:50, Thursdays 19:50, when room closures begin; building closes later. Closed Good Friday. 1 January opens 11:00. Confirm holiday exceptions."
+    },
+    "coordinates": null,
+    "sources": [
+      {
+        "label": "Supplied source reference",
+        "url": "https://www.nationalgallery.ie/visit-us/visitor-guide"
+      },
+      {
+        "label": "Opening hours",
+        "url": "https://www.nationalgallery.ie/visit-us/opening-hours"
+      }
+    ],
+    "verifiedAt": "2026-12-01",
+    "provenance": "verified",
+    "datasetDate": "2026-12-01",
+    "proposedCategory": "Recommended",
+    "variableCosts": false,
+    "reviewNote": null,
+    "imageSource": "https://commons.wikimedia.org/wiki/File:National_Gallery_of_Ireland_Millennium_wing_outside.jpg",
+    "imageLicense": "CC0 1.0",
+    "imageAlt": "Landscape photograph of the Millennium Wing of the National Gallery of Ireland viewed from Lincoln Place, showing the modern stone gallery facade and entrance area in Dublin, Ireland."
+  },
+  {
+    "id": "DUB-003",
+    "city": "Dublin",
+    "country": "Ireland",
+    "name": "National Museum – Archaeology",
+    "area": "City Centre",
+    "description": "Take your curiosity indoors. An archaeology museum option for travellers drawn to history and culture, with free general admission in the supplied dataset.",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Interior_of_the_National_Museum_of_Ireland-Archaeology_at_Kildare_Street%2C_Dublin_2%2C_Ireland.jpg",
+    "imageCredit": "Osama Shukir Muhammed Amin FRCP(Glasg) (Neuroforever)",
+    "imageNote": "Authentic Wikimedia Commons photograph; cropped responsively to a 16:9 frame.",
+    "interests": [
+      "history",
+      "free"
+    ],
+    "environment": "indoor",
+    "admission": 0,
+    "priceType": "free",
+    "priceNote": "Free. Pre-researched dataset; confirm current admission and any extras.",
+    "durationMinutes": 90,
+    "durationStatus": "estimated",
+    "accessible": null,
+    "reviewSentiment": null,
+    "status": "open",
+    "hiddenCandidate": false,
+    "bookingRequired": false,
+    "crowdingCaution": null,
+    "cautions": [
+      "Check opening hours."
+    ],
+    "expectation": null,
+    "reality": null,
+    "alternativeId": "DUB-002",
+    "hours": null,
+    "coordinates": null,
+    "sources": [
+      {
+        "label": "Supplied source reference",
+        "url": "https://source.museum.ie/en-ie/museums/archaeology"
+      }
+    ],
+    "verifiedAt": null,
+    "provenance": "pre-researched",
+    "datasetDate": "2026-12-01",
+    "proposedCategory": "Recommended",
+    "variableCosts": false,
+    "reviewNote": null,
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Interior_of_the_National_Museum_of_Ireland-Archaeology_at_Kildare_Street,_Dublin_2,_Ireland.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageAlt": "Wide landscape interior view of the National Museum of Ireland–Archaeology at Kildare Street in Dublin, showing the museum gallery interior."
+  },
+  {
+    "id": "DUB-004",
+    "city": "Dublin",
+    "country": "Ireland",
+    "name": "National Botanic Gardens",
+    "area": "Glasnevin",
+    "description": "A greener side of Dublin. Wander botanical collections and beautifully restored Victorian glasshouses, away from the city-centre circuit.",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Glasshouse_of_Botanic_Gardens_Glasnevin_-147537_%2846618426011%29.jpg",
+    "imageCredit": "William Murphy",
+    "imageNote": "Authentic Wikimedia Commons photograph; cropped responsively to a 16:9 frame.",
+    "interests": [
+      "nature",
+      "photography",
+      "free"
+    ],
+    "environment": "mixed",
+    "admission": 0,
+    "priceType": "free",
+    "priceNote": "Free. Pre-researched dataset; confirm current admission and any extras.",
+    "durationMinutes": 90,
+    "durationStatus": "estimated",
+    "accessible": null,
+    "reviewSentiment": null,
+    "status": "open",
+    "hiddenCandidate": false,
+    "bookingRequired": false,
+    "crowdingCaution": null,
+    "cautions": [
+      "Guided tours may cost extra.",
+      "Outdoor paths are weather-dependent; the glasshouses do not make the whole visit rainproof.",
+      "No picnics, dogs, cycling or running in the gardens.",
+      "Entry gates close 15 minutes before closing. Check seasonal and public-holiday hours."
+    ],
+    "expectation": "A park for a picnic or a run.",
+    "reality": "A scientific botanical collection: picnics, running, bicycles and dogs are not allowed.",
+    "alternativeId": "DUB-002",
+    "hours": {
+      "weekly": {
+        "0": [
+          600,
+          990
+        ],
+        "1": [
+          540,
+          990
+        ],
+        "2": [
+          540,
+          990
+        ],
+        "3": [
+          540,
+          990
+        ],
+        "4": [
+          540,
+          990
+        ],
+        "5": [
+          540,
+          990
+        ],
+        "6": [
+          600,
+          990
+        ]
+      },
+      "closedDates": [
+        "12-25"
+      ],
+      "note": "Verified winter schedule from 2 November 2026. A conservative 16:30 finish is used year-round; summer hours may be longer. Public holidays open at 10:00."
+    },
+    "coordinates": null,
+    "sources": [
+      {
+        "label": "Supplied source reference",
+        "url": "https://www.botanicgardens.ie/glasnevin/"
+      },
+      {
+        "label": "Opening hours",
+        "url": "https://www.botanicgardens.ie/glasnevin/opening-hours/"
+      }
+    ],
+    "verifiedAt": "2026-12-01",
+    "provenance": "verified",
+    "datasetDate": "2026-12-01",
+    "proposedCategory": "Recommended",
+    "variableCosts": false,
+    "reviewNote": null,
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Glasshouse_of_Botanic_Gardens_Glasnevin_-147537_(46618426011).jpg",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageAlt": "Front-facing landscape photograph of a distinctive glasshouse at the National Botanic Gardens in Glasnevin, Dublin, with its symmetrical metal-and-glass structure, lawns, planted borders, and mature trees visible around it."
+  },
+  {
+    "id": "DUB-005",
+    "city": "Dublin",
+    "country": "Ireland",
+    "name": "Phoenix Park",
+    "area": "Dublin 8",
+    "description": "A generous pause in the city. Choose a longer walk, bring your camera and leave a little room in the day for green space.",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Woodland_Area_Phoenix_Park_Dublin_-_geograph.org.uk_-_4687088.jpg",
+    "imageCredit": "James Emmans",
+    "imageNote": "Authentic Wikimedia Commons photograph; cropped responsively to a 16:9 frame.",
+    "interests": [
+      "nature",
+      "photography",
+      "free"
+    ],
+    "environment": "outdoor",
+    "admission": 0,
+    "priceType": "free",
+    "priceNote": "Free. Pre-researched dataset; confirm current admission and any extras.",
+    "durationMinutes": 120,
+    "durationStatus": "estimated",
+    "accessible": null,
+    "reviewSentiment": null,
+    "status": "open",
+    "hiddenCandidate": false,
+    "bookingRequired": false,
+    "crowdingCaution": null,
+    "cautions": [
+      "Separate attractions may charge."
+    ],
+    "expectation": null,
+    "reality": null,
+    "alternativeId": "DUB-002",
+    "hours": null,
+    "coordinates": null,
+    "sources": [
+      {
+        "label": "Supplied source reference",
+        "url": "https://heritageireland.ie/places-to-visit/phoenix-park/"
+      }
+    ],
+    "verifiedAt": null,
+    "provenance": "pre-researched",
+    "datasetDate": "2026-12-01",
+    "proposedCategory": "Recommended",
+    "variableCosts": false,
+    "reviewNote": null,
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Woodland_Area_Phoenix_Park_Dublin_-_geograph.org.uk_-_4687088.jpg",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageAlt": "A wide landscape view of a wooded area and grassland beside a road in Phoenix Park, Dublin, with trees forming a dense backdrop."
+  },
+  {
+    "id": "DUB-006",
+    "city": "Dublin",
+    "country": "Ireland",
+    "name": "People's Flower Gardens",
+    "area": "Dublin 8",
+    "description": "A smaller garden stop within Phoenix Park. A hidden-gem candidate from the supplied dataset for travellers who prefer a slower, greener discovery.",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Phoenix%20Park%20-%20Dublin%20%28Ireland%29%20%287909344158%29.jpg",
+    "imageCredit": "William Murphy",
+    "imageNote": "Authentic Wikimedia Commons photograph; cropped responsively to a 16:9 frame.",
+    "interests": [
+      "nature",
+      "hidden",
+      "free"
+    ],
+    "environment": "outdoor",
+    "admission": 0,
+    "priceType": "free",
+    "priceNote": "Free. Pre-researched dataset; confirm current admission and any extras.",
+    "durationMinutes": 45,
+    "durationStatus": "estimated",
+    "accessible": null,
+    "reviewSentiment": null,
+    "status": "open",
+    "hiddenCandidate": true,
+    "bookingRequired": false,
+    "crowdingCaution": null,
+    "cautions": [
+      "Located within Phoenix Park."
+    ],
+    "expectation": null,
+    "reality": null,
+    "alternativeId": "DUB-002",
+    "hours": null,
+    "coordinates": null,
+    "sources": [
+      {
+        "label": "Supplied source reference",
+        "url": "https://heritageireland.ie/places-to-visit/phoenix-park-peoples-flower-gardens/"
+      }
+    ],
+    "verifiedAt": null,
+    "provenance": "pre-researched",
+    "datasetDate": "2026-12-01",
+    "proposedCategory": "Hidden Gem Candidate",
+    "variableCosts": false,
+    "reviewNote": null,
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Phoenix_Park_-_Dublin_(Ireland)_(7909344158).jpg",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageAlt": "A vividly planted ornamental bedding display of red, yellow, and green foliage with palm-like plants, clipped hedges, lawn, paths, and railings in the People's Flower Gardens in Phoenix Park, Dublin."
+  },
+  {
+    "id": "DUB-007",
+    "city": "Dublin",
+    "country": "Ireland",
+    "name": "St Stephen's Green",
+    "area": "City Centre",
+    "description": "A short green escape in the city centre. An easy-going option for a walk between other discoveries, subject to the park’s closing time.",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dublin_Stephen%27s_Green-44_edit.jpg",
+    "imageCredit": "Dronepicr (photograph), edited by King of Hearts",
+    "imageNote": "Authentic Wikimedia Commons photograph; cropped responsively to a 16:9 frame.",
+    "interests": [
+      "nature",
+      "free"
+    ],
+    "environment": "outdoor",
+    "admission": 0,
+    "priceType": "free",
+    "priceNote": "Free. Pre-researched dataset; confirm current admission and any extras.",
+    "durationMinutes": 45,
+    "durationStatus": "estimated",
+    "accessible": null,
+    "reviewSentiment": null,
+    "status": "open",
+    "hiddenCandidate": false,
+    "bookingRequired": false,
+    "crowdingCaution": null,
+    "cautions": [
+      "Check closing time."
+    ],
+    "expectation": null,
+    "reality": null,
+    "alternativeId": "DUB-002",
+    "hours": null,
+    "coordinates": null,
+    "sources": [
+      {
+        "label": "Supplied source reference",
+        "url": "https://heritageireland.ie/visit/places-to-visit/st-stephens-green/"
+      }
+    ],
+    "verifiedAt": null,
+    "provenance": "pre-researched",
+    "datasetDate": "2026-12-01",
+    "proposedCategory": "Recommended",
+    "variableCosts": false,
+    "reviewNote": null,
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Dublin_Stephen's_Green-44_edit.jpg",
+    "imageLicense": "CC BY 3.0",
+    "imageAlt": "A high-resolution aerial landscape view looking down over St Stephen's Green park in central Dublin, with its tree-lined paths, lawns, pond, surrounding streets, and city buildings visible in autumn light."
+  },
+  {
+    "id": "DUB-008",
+    "city": "Dublin",
+    "country": "Ireland",
+    "name": "Donabate–Portrane Cliff Walk",
+    "area": "North County Dublin",
+    "description": "A coastal-walk alternative in North County Dublin. A hidden-gem candidate for a nature-focused day, with path and weather conditions to check first.",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lambay_from_donabate_portrane.jpg",
+    "imageCredit": "Dwellings",
+    "imageNote": "Authentic Wikimedia Commons photograph; cropped responsively to a 16:9 frame.",
+    "interests": [
+      "nature",
+      "hidden",
+      "free"
+    ],
+    "environment": "outdoor",
+    "admission": 0,
+    "priceType": "free",
+    "priceNote": "Free. Pre-researched dataset; confirm current admission and any extras.",
+    "durationMinutes": 90,
+    "durationStatus": "estimated",
+    "accessible": null,
+    "reviewSentiment": null,
+    "status": "open",
+    "hiddenCandidate": true,
+    "bookingRequired": false,
+    "crowdingCaution": null,
+    "cautions": [
+      "Check weather and path conditions."
+    ],
+    "expectation": null,
+    "reality": null,
+    "alternativeId": "DUB-002",
+    "hours": null,
+    "coordinates": null,
+    "sources": [
+      {
+        "label": "Supplied source reference",
+        "url": "https://www.visitdublin.com/guides/dublin-coastal-trail"
+      }
+    ],
+    "verifiedAt": null,
+    "provenance": "pre-researched",
+    "datasetDate": "2026-12-01",
+    "proposedCategory": "Hidden Gem Candidate",
+    "variableCosts": false,
+    "reviewNote": null,
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Lambay_from_donabate_portrane.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageAlt": "Pink sea thrift flowers in the foreground frame the rocky shoreline and calm Irish Sea, with Lambay Island visible offshore, photographed from the Donabate–Portrane Cliff Walk in County Dublin."
+  },
+  {
+    "id": "DUB-009",
+    "city": "Dublin",
+    "country": "Ireland",
+    "name": "Malahide Beach",
+    "area": "Malahide",
+    "description": "Make a little space for the coast. A free beach stop for nature lovers and photographers, with food and the journey budgeted separately.",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Malahide_Beach_-_HDR_%288431235405%29.jpg",
+    "imageCredit": "Nicolas Raymond (freestock.ca)",
+    "imageNote": "Authentic Wikimedia Commons photograph; cropped responsively to a 16:9 frame.",
+    "interests": [
+      "nature",
+      "beaches",
+      "photography",
+      "free"
+    ],
+    "environment": "outdoor",
+    "admission": 0,
+    "priceType": "free",
+    "priceNote": "Free. Pre-researched dataset; confirm current admission and any extras.",
+    "durationMinutes": 60,
+    "durationStatus": "estimated",
+    "accessible": null,
+    "reviewSentiment": null,
+    "status": "open",
+    "hiddenCandidate": false,
+    "bookingRequired": false,
+    "crowdingCaution": null,
+    "cautions": [
+      "Transport and food costs excluded."
+    ],
+    "expectation": null,
+    "reality": null,
+    "alternativeId": "DUB-002",
+    "hours": null,
+    "coordinates": null,
+    "sources": [
+      {
+        "label": "Supplied source reference",
+        "url": "https://www.visitdublin.com/guides/dublin-coastal-trail"
+      }
+    ],
+    "verifiedAt": null,
+    "provenance": "pre-researched",
+    "datasetDate": "2026-12-01",
+    "proposedCategory": "Recommended",
+    "variableCosts": false,
+    "reviewNote": null,
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Malahide_Beach_-_HDR_(8431235405).jpg",
+    "imageLicense": "CC BY 2.0",
+    "imageAlt": "Wide-angle HDR landscape of Malahide Beach in Dublin, Ireland, showing the sandy shoreline and coastal scenery under a bright sky."
+  },
+  {
+    "id": "DUB-010",
+    "city": "Dublin",
+    "country": "Ireland",
+    "name": "Portmarnock Beach",
+    "area": "Portmarnock",
+    "description": "A slower stretch of your Dublin adventure. A beach walk for fresh-air travellers; check weather and tides before making the journey.",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Portmarnock_Pano.jpg",
+    "imageCredit": "Bonners2",
+    "imageNote": "Authentic Wikimedia Commons photograph; cropped responsively to a 16:9 frame.",
+    "interests": [
+      "beaches",
+      "nature",
+      "free"
+    ],
+    "environment": "outdoor",
+    "admission": 0,
+    "priceType": "free",
+    "priceNote": "Free. Pre-researched dataset; confirm current admission and any extras.",
+    "durationMinutes": 90,
+    "durationStatus": "estimated",
+    "accessible": null,
+    "reviewSentiment": null,
+    "status": "open",
+    "hiddenCandidate": false,
+    "bookingRequired": false,
+    "crowdingCaution": null,
+    "cautions": [
+      "Check weather and tides."
+    ],
+    "expectation": null,
+    "reality": null,
+    "alternativeId": "DUB-002",
+    "hours": null,
+    "coordinates": null,
+    "sources": [
+      {
+        "label": "Supplied source reference",
+        "url": "https://www.visitdublin.com/guides/best-dublin-beaches"
+      }
+    ],
+    "verifiedAt": null,
+    "provenance": "pre-researched",
+    "datasetDate": "2026-12-01",
+    "proposedCategory": "Recommended",
+    "variableCosts": false,
+    "reviewNote": null,
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Portmarnock_Pano.jpg",
+    "imageLicense": "CC BY 3.0",
+    "imageAlt": "Wide panoramic view of Portmarnock Beach in Dublin, showing the sandy shoreline and tidal flats, calm sea, and grassy dunes under a cloudy sky."
+  },
+  {
+    "id": "DUB-011",
+    "city": "Dublin",
+    "country": "Ireland",
+    "name": "Skerries Coastal Walk",
+    "area": "Skerries",
+    "description": "Trade the city-centre circuit for a coastal walk. A photography-friendly hidden-gem candidate, with extra travel time and transport costs to consider.",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Harbor_at_Skerries%2C_Ireland.JPG",
+    "imageCredit": "Joy Stovall (Joyous!), improved by Ww2censor",
+    "imageNote": "Authentic Wikimedia Commons photograph; cropped responsively to a 16:9 frame.",
+    "interests": [
+      "nature",
+      "photography",
+      "hidden",
+      "free"
+    ],
+    "environment": "outdoor",
+    "admission": 0,
+    "priceType": "free",
+    "priceNote": "Free. Pre-researched dataset; confirm current admission and any extras.",
+    "durationMinutes": 90,
+    "durationStatus": "estimated",
+    "accessible": null,
+    "reviewSentiment": null,
+    "status": "open",
+    "hiddenCandidate": true,
+    "bookingRequired": false,
+    "crowdingCaution": null,
+    "cautions": [
+      "Additional transport costs."
+    ],
+    "expectation": null,
+    "reality": null,
+    "alternativeId": "DUB-002",
+    "hours": null,
+    "coordinates": null,
+    "sources": [
+      {
+        "label": "Supplied source reference",
+        "url": "https://www.visitdublin.com/guides/dublin-walks-and-cycles"
+      }
+    ],
+    "verifiedAt": null,
+    "provenance": "pre-researched",
+    "datasetDate": "2026-12-01",
+    "proposedCategory": "Hidden Gem Candidate",
+    "variableCosts": false,
+    "reviewNote": null,
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Harbor_at_Skerries,_Ireland.JPG",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageAlt": "Skerries Coastal Walk at Skerries Harbour, Dublin, viewed from the sandy shore with calm water, moored boats, and brightly painted harbour houses across the bay."
+  },
+  {
+    "id": "DUB-012",
+    "city": "Dublin",
+    "country": "Ireland",
+    "name": "Kilmainham Gaol",
+    "area": "Kilmainham",
+    "description": "A history-and-heritage option that needs a little preparation. Use the official booking source to confirm a ticket and the admission price before adding it.",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kilmainham%20Gaol%20Entrance%20with%20tourists.jpg",
+    "imageCredit": "Adam Jones (Domdomegg)",
+    "imageNote": "Authentic Wikimedia Commons photograph; cropped responsively to a 16:9 frame.",
+    "interests": [
+      "history"
+    ],
+    "environment": "indoor",
+    "admission": null,
+    "priceType": "unavailable",
+    "priceNote": "Paid, exact price unavailable. Pre-researched dataset; confirm current admission and any extras.",
+    "durationMinutes": 90,
+    "durationStatus": "estimated",
+    "accessible": null,
+    "reviewSentiment": null,
+    "status": "open",
+    "hiddenCandidate": false,
+    "bookingRequired": true,
+    "crowdingCaution": null,
+    "cautions": [
+      "Check ticket availability and use official booking website."
+    ],
+    "expectation": null,
+    "reality": null,
+    "alternativeId": "DUB-002",
+    "hours": null,
+    "coordinates": null,
+    "sources": [
+      {
+        "label": "Supplied source reference",
+        "url": "https://heritageireland.ie/places-to-visit/kilmainham-gaol/"
+      }
+    ],
+    "verifiedAt": null,
+    "provenance": "pre-researched",
+    "datasetDate": "2026-12-01",
+    "proposedCategory": "Booking Caution",
+    "variableCosts": false,
+    "reviewNote": null,
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kilmainham_Gaol_Entrance_with_tourists.jpg",
+    "imageLicense": "CC BY 4.0",
+    "imageAlt": "The entrance to Kilmainham Gaol in Dublin, with visitors gathered outside the historic prison entrance during opening hours."
+  },
+  {
+    "id": "DUB-013",
+    "city": "Dublin",
+    "country": "Ireland",
+    "name": "Temple Bar District",
+    "area": "City Centre",
+    "description": "Explore the district without an entry ticket, then decide where to spend. Venue prices vary: compare menus and keep paid food, drinks and entertainment separate.",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dublin_City_Temple_Bar.jpg",
+    "imageCredit": "Oliver Gargan",
+    "imageNote": "Authentic Wikimedia Commons photograph; cropped responsively to a 16:9 frame.",
+    "interests": [
+      "nightlife",
+      "history",
+      "free"
+    ],
+    "environment": "mixed",
+    "admission": 0,
+    "priceType": "free",
+    "priceNote": "Free to explore, venue expenses variable. Pre-researched dataset; confirm current admission and any extras.",
+    "durationMinutes": 60,
+    "durationStatus": "estimated",
+    "accessible": null,
+    "reviewSentiment": null,
+    "status": "open",
+    "hiddenCandidate": false,
+    "bookingRequired": false,
+    "crowdingCaution": null,
+    "cautions": [
+      "Compare restaurant and pub prices before purchasing.",
+      "Free to explore does not mean free food, drinks or entertainment. Venue expenses are variable and are not included in the admission total."
+    ],
+    "expectation": null,
+    "reality": null,
+    "alternativeId": "DUB-002",
+    "hours": null,
+    "coordinates": null,
+    "sources": [
+      {
+        "label": "Supplied source reference",
+        "url": "https://www.visitdublin.com/guides/things-to-do-temple-bar"
+      },
+      {
+        "label": "The Temple Bar Pub reviews — specific venue only",
+        "url": "https://www.tripadvisor.co.uk/Attraction_Review-g186605-d188823-Reviews-The_Temple_Bar_Pub-Dublin_County_Dublin.html"
+      }
+    ],
+    "verifiedAt": null,
+    "provenance": "pre-researched",
+    "datasetDate": "2026-12-01",
+    "proposedCategory": "Budget Caution",
+    "variableCosts": true,
+    "reviewNote": "Pre-researched qualitative note: The Temple Bar Pub has positive feedback about atmosphere and music and negative feedback about prices. This concerns that specific pub, not the whole Temple Bar District. No numerical review sentiment is available; the scoring factor is excluded.",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Dublin_City_Temple_Bar.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageAlt": "A broad daylight view of the book market in Temple Bar Square, within Dublin's Temple Bar District, with market stalls and historic urban buildings."
+  },
+  {
+    "id": "DUB-014",
+    "city": "Dublin",
+    "country": "Ireland",
+    "name": "Dublin Castle",
+    "area": "City Centre",
+    "description": "A heritage and architecture destination reported closed in the supplied December 2026 dataset. Excluded from planning until reopening is independently confirmed.",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dublin%20Castle%27s%20Upper%20Castle%20Yard.jpg",
+    "imageCredit": "William Murphy",
+    "imageNote": "Authentic Wikimedia Commons photograph; cropped responsively to a 16:9 frame.",
+    "interests": [
+      "history"
+    ],
+    "environment": "indoor",
+    "admission": null,
+    "priceType": "unavailable",
+    "priceNote": "Unknown. Pre-researched dataset; confirm current admission and any extras.",
+    "durationMinutes": 90,
+    "durationStatus": "estimated",
+    "accessible": null,
+    "reviewSentiment": null,
+    "status": "closed",
+    "hiddenCandidate": false,
+    "bookingRequired": false,
+    "crowdingCaution": null,
+    "cautions": [
+      "Dataset reports closure until end of 2026; verify reopening before inclusion.",
+      "Closure is a pre-researched dataset report, not a live verification. Do not assume reopening after December; verify before changing status."
+    ],
+    "expectation": null,
+    "reality": null,
+    "alternativeId": "DUB-002",
+    "hours": null,
+    "coordinates": null,
+    "sources": [
+      {
+        "label": "Supplied source reference",
+        "url": "https://www.visitdublin.com/dublin-castle"
+      }
+    ],
+    "verifiedAt": null,
+    "provenance": "pre-researched",
+    "datasetDate": "2026-12-01",
+    "proposedCategory": "Temporarily Closed",
+    "variableCosts": false,
+    "reviewNote": null,
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Dublin_Castle's_Upper_Castle_Yard.jpg",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageAlt": "Landscape view of Dublin Castle's Upper Castle Yard in Dublin, Ireland, showing the castle courtyard and surrounding historic buildings."
+  },
+  {
+    "id": "DUB-015",
+    "city": "Dublin",
+    "country": "Ireland",
+    "name": "Chester Beatty",
+    "area": "City Centre",
+    "description": "An art, culture and history option reported closed in the supplied dataset through December 2026. A possible future visit, not a stop in the current itinerary.",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chester%20Beatty%20Museum%20-%20Library%20-%20Dublin%202019.jpg",
+    "imageCredit": "PersianDutchNetwork",
+    "imageNote": "Authentic Wikimedia Commons photograph; cropped responsively to a 16:9 frame.",
+    "interests": [
+      "art",
+      "history",
+      "free"
+    ],
+    "environment": "indoor",
+    "admission": 0,
+    "priceType": "free",
+    "priceNote": "Normally free. Pre-researched dataset; confirm current admission and any extras.",
+    "durationMinutes": 90,
+    "durationStatus": "estimated",
+    "accessible": null,
+    "reviewSentiment": null,
+    "status": "closed",
+    "hiddenCandidate": false,
+    "bookingRequired": false,
+    "crowdingCaution": null,
+    "cautions": [
+      "Dataset reports closure until end of December 2026; verify reopening before inclusion.",
+      "Closure is a pre-researched dataset report, not a live verification. Do not assume reopening after December; verify before changing status."
+    ],
+    "expectation": null,
+    "reality": null,
+    "alternativeId": "DUB-002",
+    "hours": null,
+    "coordinates": null,
+    "sources": [
+      {
+        "label": "Supplied source reference",
+        "url": "https://www.visitdublin.com/chester-beatty"
+      }
+    ],
+    "verifiedAt": null,
+    "provenance": "pre-researched",
+    "datasetDate": "2026-12-01",
+    "proposedCategory": "Temporarily Closed",
+    "variableCosts": false,
+    "reviewNote": null,
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Chester_Beatty_Museum_-_Library_-_Dublin_2019.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageAlt": "Landscape photograph of the Chester Beatty Museum and Library in Dublin, Ireland, the destination’s building shown in its Dublin Castle setting."
+  }
+]
